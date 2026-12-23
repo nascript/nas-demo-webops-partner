@@ -1,0 +1,7 @@
+{
+  "name": "nas-demo-webops-partner",
+  "version": "1.0.0",
+  "description": "Nas Demo Partner - demo app for WebOps marketplace versioning.",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" }
+}
